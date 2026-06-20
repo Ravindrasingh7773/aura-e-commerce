@@ -1,0 +1,34 @@
+:root {
+  /* Brand Luxury Palette */
+  --royal-maroon: #721121;
+  --antique-gold: #D4AF37;
+  --palace-emerald: #0A3A2F;
+  --heritage-ivory: #FDFBF7;
+  --pure-white: #FFFFFF;
+  --charcoal-black: #2B2B2B;
+
+  /* Semantic Theme Mapping */
+  --background: var(--heritage-ivory);
+  --foreground: var(--charcoal-black);
+  
+  --primary: var(--royal-maroon);
+  --primary-foreground: var(--pure-white);
+  
+  --accent: var(--antique-gold);
+  --accent-foreground: var(--charcoal-black);
+  
+  --secondary: var(--palace-emerald);
+  --secondary-foreground: var(--pure-white);
+  
+  --card: var(--pure-white);
+  --card-foreground: var(--charcoal-black);
+  
+  --muted: #F3ECE0;
+  --muted-foreground: #6B7280;
+  
+  --border: #E5E7EB;
+  --input: #E5E7EB;
+  --ring: var(--royal-maroon);
+
+  --radius: 0.5rem;
+}
